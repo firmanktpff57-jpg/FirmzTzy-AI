@@ -1,0 +1,2 @@
+# FirmzTzy-AI
+Ai pintar
